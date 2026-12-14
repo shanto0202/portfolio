@@ -19,7 +19,7 @@ import { profile, links, projects, services, process, pricing } from '../data/co
   </section>
 
   <section class="work-section shell" id="work" aria-labelledby="work-heading">
-    <div class="section-heading"><h2 id="work-heading">Selected work</h2><p>Ideas made tangible.<br />Portfolio demos & concepts.</p></div>
+    <div class="section-heading"><h2 id="work-heading">Selected work</h2><p>Ideas made tangible. <br />Portfolio demos & concepts.</p></div>
     <div class="featured-grid">{projects.slice(0, 2).map(project => <ProjectCard project={project} featured />)}</div>
     <div class="more-work-grid">{projects.slice(2).map(project => <ProjectCard project={project} />)}</div>
     <a class="text-link all-work-link" href={links.contra} target="_blank" rel="noopener noreferrer">Explore my work on Contra<Arrow diagonal /><span class="sr-only"> (opens in a new tab)</span></a>
