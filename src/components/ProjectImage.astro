@@ -1,0 +1,5 @@
+---
+interface Props { name: string; alt: string; priority?: boolean; sizes?: string }
+const { name, alt, priority = false, sizes = '(max-width: 700px) calc(100vw - 40px), (max-width: 1100px) 50vw, 760px' } = Astro.props;
+---
+<img src={`/images/${name}-960.webp`} srcset={`/images/${name}-640.webp 640w, /images/${name}-960.webp 960w, /images/${name}-1440.webp 1440w`} sizes={sizes} width="1440" height="1000" alt={alt} loading={priority ? 'eager' : 'lazy'} fetchpriority={priority ? 'high' : 'auto'} decoding="async" />

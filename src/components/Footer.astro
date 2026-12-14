@@ -1,0 +1,14 @@
+---
+import { links, profile } from '../data/content';
+import Arrow from './Arrow.astro';
+---
+<footer class="site-footer shell">
+  <div><a class="footer-name" href="/" translate="no">{profile.name}</a><p>Web development, from Dhaka.</p></div>
+  <nav aria-label="Social profiles">
+    <a href={links.contra} target="_blank" rel="noopener noreferrer">Contra<Arrow diagonal /><span class="sr-only"> (opens in a new tab)</span></a>
+    <a href={links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn<Arrow diagonal /><span class="sr-only"> (opens in a new tab)</span></a>
+    <a href={links.github} target="_blank" rel="noopener noreferrer">GitHub<Arrow diagonal /><span class="sr-only"> (opens in a new tab)</span></a>
+    {links.fiverr && <a href={links.fiverr} target="_blank" rel="noopener noreferrer">Fiverr<Arrow diagonal /><span class="sr-only"> (opens in a new tab)</span></a>}
+  </nav>
+  <a class="back-top" href="#top">Back to top<Arrow class="arrow-up" /></a>
+</footer>

@@ -1,0 +1,12 @@
+---
+import { profile, links, navigation } from '../data/content';
+import Arrow from './Arrow.astro';
+const isHome = Astro.url.pathname === '/';
+---
+<header class="site-header shell">
+  <a class="wordmark" href="/" aria-label={`${profile.name}, home`} translate="no">{profile.name}<span class="wordmark-dot" aria-hidden="true">.</span></a>
+  <nav aria-label="Main navigation">
+    {navigation.map(item => <a href={isHome ? item.href.slice(1) : item.href}>{item.label}</a>)}
+  </nav>
+  <a class="header-cta" href={links.contra} target="_blank" rel="noopener noreferrer">Discuss a project<Arrow diagonal /><span class="sr-only"> on Contra (opens in a new tab)</span></a>
+</header>

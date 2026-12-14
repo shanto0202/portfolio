@@ -1,0 +1,41 @@
+---
+import { contact, links } from '../data/content';
+import Arrow from './Arrow.astro';
+---
+<section class="contact-section" id="contact" aria-labelledby="contact-heading">
+  <div class="shell contact-grid">
+    <div class="contact-intro">
+      <p class="section-label">Let’s work together</p>
+      <h2 id="contact-heading">{contact.heading}</h2>
+      <p class="contact-description">{contact.description}</p>
+      <a class="button button-light" href={links.contra} target="_blank" rel="noopener noreferrer">Discuss a project on Contra<Arrow diagonal /><span class="sr-only"> (opens in a new tab)</span></a>
+      <a class="contact-secondary" href={links.linkedin} target="_blank" rel="noopener noreferrer">Prefer LinkedIn? Message me there<Arrow diagonal /><span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+    <div class="brief-panel">
+      <h3>A few details to get us started</h3>
+      <ul>{contact.checklist.map(item => <li><span aria-hidden="true">✓</span>{item}</li>)}</ul>
+      <button class="copy-brief" type="button" data-copy-brief hidden>Copy brief template<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2" /><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" /></svg></button>
+      <p class="copy-status" aria-live="polite" data-copy-status></p>
+      <textarea class="brief-fallback" aria-label="Project brief template to copy" readonly hidden data-brief-template>{contact.briefTemplate}</textarea>
+    </div>
+  </div>
+</section>
+<script>
+  const button = document.querySelector<HTMLButtonElement>('[data-copy-brief]');
+  const template = document.querySelector<HTMLTextAreaElement>('[data-brief-template]');
+  const status = document.querySelector<HTMLElement>('[data-copy-status]');
+  if (button && template && status) {
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(template.value);
+        status.textContent = 'Copied. Paste the brief into your message on Contra or LinkedIn.';
+      } catch {
+        template.hidden = false;
+        template.focus();
+        template.select();
+        status.textContent = 'Select and copy the template below, then paste it into your message.';
+      }
+    });
+  }
+</script>

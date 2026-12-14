@@ -1,0 +1,16 @@
+.cache/
+node_modules/
+dist/
+.astro/
+.claude/
+.agents/
+.env
+.env.*
+!.env.example
+*.log
+qa/tmp/
+qa/source-captures/
+playwright-report/
+test-results/
+.DS_Store
+Thumbs.db
