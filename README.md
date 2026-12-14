@@ -1,5 +1,7 @@
 # Shaharia Rahman Santo — Portfolio
 
+Source repository: [shanto0202/portfolio](https://github.com/shanto0202/portfolio).
+
 A static Astro + TypeScript portfolio for small businesses, founders and agencies. Includes an editorial homepage, four case-study pages, real optimized demo screenshots, Contra-first contact links, a copyable project brief, social metadata and a custom 404. No contact form, analytics or embedded 3D demos.
 
 ## Run locally

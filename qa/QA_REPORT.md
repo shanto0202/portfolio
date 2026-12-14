@@ -36,4 +36,4 @@ Fiverr returned HTTP 403 with a human-verification page. The handle is retained 
 
 Screenshots in `qa/screenshots/`: homepage at 360/768/1440px and all four case-study pages at 1440px. Native clipboard text was verified after normalizing Windows CRLF line endings.
 
-The user should review the finished design and content, authorize the selected GitHub account for source upload, and choose hosting/the final public origin before publishing. Set `SITE_URL` for deployment. A profile photo and independently verified Fiverr URL are optional future additions.
+The user authorized the public source repository at https://github.com/shanto0202/portfolio. Before website publication, review the finished design and content and choose hosting/the final public origin. Set `SITE_URL` for deployment. A profile photo and independently verified Fiverr URL are optional future additions.

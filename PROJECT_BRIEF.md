@@ -10,6 +10,6 @@ Visual direction: warm off-white, dark type, a restrained blue accent, editorial
 
 Truth constraints: supplied project names and links, verified demo features or supplied facts, explicitly identified demos/concepts, no invented clients, results or endorsements. No private contact details, disconnected form or fabricated profile photo.
 
-Git delivery: user explicitly requested a new public `portfolio` repository under **shanto0202**, not the preconnected ShantoNull11 account. Upload requires authorization for the selected GitHub account. Website deployment remains pending review; do not publish the website from the repository-upload instruction alone.
+Git delivery: user explicitly requested a new public `portfolio` repository under **shanto0202** and completed GitHub authorization for that account. Website deployment remains pending review; do not publish the website from the repository-upload instruction alone.
 
 Content source: user's detailed brief in the conversation. All public links, project text, profile, contact checklist and optional package pricing are centralized in `src/data/content.ts`. Package display is disabled by default.
